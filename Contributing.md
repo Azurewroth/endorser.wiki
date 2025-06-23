@@ -48,4 +48,4 @@ Join the project Discord or community forums (if available) to discuss ideas.
 Thank You!
 Your contributions make this tool better for everyone. We appreciate your time and effort!
 
-🔗 Back to Home
+[🔗 Back to Home](https://github.com/Azurewroth/endorser/wiki)
