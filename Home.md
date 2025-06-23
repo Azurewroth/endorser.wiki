@@ -23,7 +23,7 @@ We welcome contributions! Whether you want to help with coding, Wabbajack integr
 
 👉 Contributing Guidelines
 
-🗺️ Roadmap
+[🗺️ Roadmap](https://github.com/Azurewroth/endorser/wiki/Road-Map)
 ✅ Mod Organizer 2 support
 
 🛠️ Wabbajack profile integration (in development – help wanted!)
