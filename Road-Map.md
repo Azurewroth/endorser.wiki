@@ -37,4 +37,4 @@ Got a suggestion? Open an Issue on the GitHub repo or visit the Contributing pag
 📬 Want to help shape the roadmap?
 👉 [Open an Issue](https://github.com/YourUsername/Batch-Endorser/issues) or Contribute
 
-🔗 Back to Home
+[🔗 Back to Home](https://github.com/Azurewroth/endorser/wiki)
