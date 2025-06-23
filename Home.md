@@ -18,7 +18,7 @@ Designed to work seamlessly with MO2, Wabbajack integration in progress
 [🚀 Getting Started](https://github.com/Azurewroth/endorser/wiki/Getting-Started)
 👉 Getting Started Guide – Step-by-step instructions to install, configure, and run Batch Endorser.
 
-🤝 Contributing
+[🤝 Contributing](https://github.com/Azurewroth/endorser/wiki/Contributing)
 We welcome contributions! Whether you want to help with coding, Wabbajack integration, testing, or feature ideas — jump in.
 
 👉 Contributing Guidelines
