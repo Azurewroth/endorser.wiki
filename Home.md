@@ -32,7 +32,7 @@ We welcome contributions! Whether you want to help with coding, Wabbajack integr
 
 💡 Future features driven by community feedback
 
-❓ FAQ
+[❓ FAQ](https://github.com/Azurewroth/endorser/wiki/FAQ)
 👉 Frequently Asked Questions
 
 🙌 Credits
