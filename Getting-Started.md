@@ -53,4 +53,4 @@ FAQ – Find solutions to common issues.
 
 Contributing – Want to help develop? Start here.
 
-🔗 Back to Home
+[🔗 Back to Home](https://github.com/Azurewroth/endorser/wiki)
