@@ -53,4 +53,4 @@ Check out the Contributing page. We welcome testers, feedback, coders, and docum
 📩 Still need help?
 Open an [Issue on GitHub](https://github.com/YourUsername/Batch-Endorser/issues) or [DM me directly] if you're in the project Discord or modding servers.
 
-🔗 Back to Home
+[🔗 Back to Home](https://github.com/Azurewroth/endorser/wiki)
